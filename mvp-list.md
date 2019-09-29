@@ -1,5 +1,4 @@
 # MVP List
-
 ***
 Facebook is a social networking website that allows registered users to create profiles, upload, like and share photos and video, send messages and keep in touch with friends, family and colleagues.
 
