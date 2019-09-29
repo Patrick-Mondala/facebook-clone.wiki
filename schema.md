@@ -21,6 +21,21 @@
 
 * index on `email`, `unique: true`
 * index on `session_token`, `unique: true`
+
+## `friendships`
+| column name | data type | details |
+| --- | :---: | --- |
+| `id` | integer | not null, primary key |
+| `requester_id` | integer | not null, indexed |
+| `requested_id` | integer | not null, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* index on `requester_id`
+    + `user` who created friend request
+* index on `requested_id`
+    + `user` who received friend request
+* index on `[requester_id, requested_id], unique: true`
+
 ## `posts`
 | column name | data type | details |
 | --- | :---: | --- |
