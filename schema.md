@@ -46,7 +46,7 @@
 | `created_at` | datetime| not null |
 | `updated_at` | datetime | not null |
 * index on `author_id`
-    + `user` who created post
+    + `user` who created `post`
 * index on `timeline_owner_id`
     + `user` who owns the timeline the `post` was posted on
 
