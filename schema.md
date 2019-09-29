@@ -21,3 +21,12 @@
 
 * index on `email`, `unique: true`
 * index on `session_token`, `unique: true`
+## `posts`
+| column name | data type | details |
+| --- | :---: | --- |
+| `id` | integer | not null, primary key |
+| `author_id` | integer | not null, indexed |
+| `user_id` | integer | not null, indexed |
+| `body` | string |  |
+| `created_at` | datetime| not null |
+| `updated_at` | datetime | not null |
