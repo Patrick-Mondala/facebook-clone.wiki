@@ -55,12 +55,16 @@
 | --- | :---: | --- |
 | `id` | integer | not null, primary key |
 | `post_id` | integer | not null, indexed |
-| `user_id` | integer | not null, indexed |
+| `tagger_id` | integer | not null, indexed |
+| `tagged_user_id` | integer | not null, indexed |
 | `created_at` | datetime| not null |
 | `updated_at` | datetime | not null |
 * index on `post_id`
-* index on `user_id`
-
+    + `post` the `tag` was made on
+* index on `tagger_id`
+    + `user` that `tagged` another `user`
+* index on `tagged_user_id`
+   + `user` that was `tagged`
 ## `comments`
 | column name | data type | details |
 | --- | :---: | --- |
