@@ -38,11 +38,10 @@ Facebook is a social networking website that allows registered users to create p
     + Unfriend users
 
 ## 5. Comments/posting on each others’ walls (10/15/2019, 2 days)
-* Posts
-    + can include
-        - text
-        - photos/videos
-        - tag friends in posts
+* Posts include
+    - text
+    - photos/videos
+    - tag friends in posts
 * Posts by friends show up in their news feed
 * Logged in users can post comments on posts on their own timeline or their friends timelines
 * Logged in users are notified when they receive a comment
