@@ -1,7 +1,7 @@
 # Database Schema
 `users`
 | column name | data type | details |
-| --- | --- | --- |
+| --- | :---: | --- |
 | `id` | integer | not null, primary key |
 | `first_name` | string | not null |
 | `last_name` | string | not null |
@@ -10,12 +10,12 @@
 | `session_token` | string | not null, indexed, unique |
 | `birth_date` | datetime | not null |
 | `gender` | string | not null |
-| `bio` | string |  |
-| `location | string |  |
-| `current_city` | string |  |
-| `hometown` | string |  |
-| `workplace` | string |  |
-| `education` | string |  |
+| `bio` | string | |
+| `location | string | |
+| `current_city` | string | |
+| `hometown` | string | |
+| `workplace` | string | |
+| `education` | string | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * index on `email`, `unique: true`
