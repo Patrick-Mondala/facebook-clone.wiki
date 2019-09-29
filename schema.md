@@ -11,7 +11,7 @@
 | `birth_date` | datetime | not null |
 | `gender` | string | not null |
 | `bio` | string | |
-| `location | string | |
+| `location` | string | |
 | `current_city` | string | |
 | `hometown` | string | |
 | `workplace` | string | |
