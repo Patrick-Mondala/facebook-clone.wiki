@@ -26,7 +26,11 @@
 | --- | :---: | --- |
 | `id` | integer | not null, primary key |
 | `author_id` | integer | not null, indexed |
-| `user_id` | integer | not null, indexed |
+| `timeline_owner_id` | integer | not null, indexed |
 | `body` | string |  |
 | `created_at` | datetime| not null |
 | `updated_at` | datetime | not null |
+* index on `author_id`
+    + `user` who created post
+* index on `timeline_owner_id`
+    + `user` who owns the timeline the `post` was posted on
