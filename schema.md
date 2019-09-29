@@ -49,3 +49,31 @@
     + `user` who created post
 * index on `timeline_owner_id`
     + `user` who owns the timeline the `post` was posted on
+
+## `tags`
+| column name | data type | details |
+| --- | :---: | --- |
+| `id` | integer | not null, primary key |
+| `post_id` | integer | not null, indexed |
+| `user_id` | integer | not null, indexed |
+| `created_at` | datetime| not null |
+| `updated_at` | datetime | not null |
+* index on `post_id`
+* index on `user_id`
+
+## `comments`
+| column name | data type | details |
+| --- | :---: | --- |
+| `id` | integer | not null, primary key |
+| `body` | string |  |
+| `author_id` | integer | not null, indexed |
+| `post_id` | integer | not null, indexed |
+| `parent_comment_id` | integer |  |
+| `created_at` | datetime| not null |
+| `updated_at` | datetime | not null |
+* index on `author_id`
+    + `user` who created `comment`
+* index on `post_id`
+    + `post` the `comment` was made on
+* `parent_comment_id`
+    + `comment` that the new `comment` was made on
