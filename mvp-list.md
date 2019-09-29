@@ -10,39 +10,39 @@ Facebook is a social networking website that allows registered users to create p
 * Users can't use certain features without logging in (view or do anything other than sign up/sign in)
 ## 3. Profiles (10/09/2019, 2 days)
 * Profiles display many parts
-+ profile picture
-+ cover picture
-+ bio
-+ 9 most recently added photos
-- with link to all photos
-+ 9 most recently added friends
-- with links to friends profiles
+    + profile picture
+    + cover picture
+    + bio
+    + 9 most recently added photos
+        - with link to all photos
+    + 9 most recently added friends
+        - with links to friends profiles
 * Logged in users can add to their profile
-+ profile picture
-+ cover picture
-+ bio
+    + profile picture
+    + cover picture
+    + bio
 * Logged in users can edit their existing profile details
 * Logged in users can makes posts on their own and their friends timelines with
-+ text
-+ photos/videos
-+ tags of other users
+    + text
+    + photos/videos
+    + tags of other users
 ## 4. Friending (10/11/2019, 2 days)
 * Users can establish friendships with other users
-+ send/accept friend requests
+    + send/accept friend requests
 * Friends can interact with each other
-+ View their timelines
-+ Posts
-- post on friends timelines
-- posts by friends show up in their news feed
-- tag friends in posts
-+ Unfriend users
+    + View their timelines
+    + Posts
+        - post on friends timelines
+        - posts by friends show up in their news feed
+        - tag friends in posts
+    + Unfriend users
 
 ## 5. Comments/posting on each others’ walls (10/15/2019, 2 days)
 * Posts
-+ can include
-- text
-- photos/videos
-- tag friends in posts
+    + can include
+        - text
+        - photos/videos
+        - tag friends in posts
 * Posts by friends show up in their news feed
 * Logged in users can post comments on posts on their own timeline or their friends timelines
 * Logged in users are notified when they receive a comment
