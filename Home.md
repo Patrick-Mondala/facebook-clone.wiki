@@ -2,4 +2,4 @@ Welcome to my facebook-clone wiki!
 # Facebook-clone Design Documents
 [Facebook-clone live](https://github.com/Patrick-Mondala/facebook/wiki/Home/)
 * [MVP List](https://github.com/Patrick-Mondala/facebook/wiki/mvp-list#mvp-list)
-* [Schema](https://github.com/Patrick-Mondala/facebook-clone/wiki/schema)
+* [Schema](https://github.com/Patrick-Mondala/facebook-clone/wiki/schema#database-schema)
