@@ -31,7 +31,7 @@
          mediaUrl: "mediahostingsite.com/medialink"
          body: "This is the very first post!",
          commentIds: [1,2],
-         userLikePostIds: [1,2,3,4] 
+         userPostLikeIds: [1,2,3,4] 
       }
     }
     comments: {
@@ -42,7 +42,7 @@
         postId: 1,
         parentCommentId: null,
         childCommentIds: [2],
-        userLikeCommentIds: [1,3,4]
+        userCommentLikeIds: [1,3,4]
       }
     }
   }
