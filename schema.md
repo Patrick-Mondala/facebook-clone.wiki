@@ -28,6 +28,7 @@
 | `id` | integer | not null, primary key |
 | `requester_id` | integer | not null, indexed |
 | `requested_id` | integer | not null, indexed |
+| `accepted` | boolean | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * index on `requester_id`
@@ -72,7 +73,7 @@
 | `body` | string |  |
 | `author_id` | integer | not null, indexed |
 | `post_id` | integer | not null, indexed |
-| `parent_comment_id` | integer |  |
+| `parent_comment_id` | integer | indexed |
 | `created_at` | datetime| not null |
 | `updated_at` | datetime | not null |
 * index on `author_id`
