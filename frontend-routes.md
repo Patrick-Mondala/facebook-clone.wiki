@@ -25,8 +25,8 @@ The following routes, defined in `App`, will render components between NavBar an
         - `ProfileCover`
             - `ProfilePicture`
                 - `ProfilePictureForm`
-            - `ProfileCover`
-                - `ProfileCoverForm`
+            - `ProfileCoverPicture`
+                - `ProfileCoverPictureForm`
             - `ProfileNav`
                 - `ProfileNavItem`
         - `ProfileSidebar`
