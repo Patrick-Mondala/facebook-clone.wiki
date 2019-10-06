@@ -44,7 +44,7 @@
 | `author_id` | integer | not null, indexed |
 | `timeline_owner_id` | integer | not null, indexed |
 | `body` | string |  |
-| `created_at` | datetime| not null |
+| `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * index on `author_id`
     + `user` who created `post`
@@ -58,7 +58,7 @@
 | `post_id` | integer | not null, indexed |
 | `tagger_id` | integer | not null, indexed |
 | `tagged_user_id` | integer | not null, indexed |
-| `created_at` | datetime| not null |
+| `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * index on `post_id`
     + `post` the `tag` was made on
@@ -74,7 +74,7 @@
 | `author_id` | integer | not null, indexed |
 | `post_id` | integer | not null, indexed |
 | `parent_comment_id` | integer | indexed |
-| `created_at` | datetime| not null |
+| `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * index on `author_id`
     + `user` who created `comment`
