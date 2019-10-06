@@ -80,5 +80,5 @@
     + `user` who created `comment`
 * index on `post_id`
     + `post` the `comment` was made on
-* `parent_comment_id`
+* index on `parent_comment_id`
     + `comment` that the new `comment` was made on
