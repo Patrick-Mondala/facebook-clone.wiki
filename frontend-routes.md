@@ -33,6 +33,8 @@ The following routes, defined in `App`, will render components between NavBar an
             - `ProfileIntro`
                 - `ProfileBio`
                 - `ProfileInformation`
+            - `ProfilePhotos`
+                - `ProfilePhotoItem`
             - `ProfileFriends`
                 - `ProfileFriendsIndex`
                     - `ProfileFriendItem`
