@@ -4,16 +4,16 @@
     users: {
       1: {
         id: 1,
-        firstName: "Patrick",
-        lastName: "Mondala",
+        first_name: "Patrick",
+        last_name: "Mondala",
         email: "patrickmondala@gmail.com",
-        birthDate: "2001-07-03",
+        birth_date: "2001-07-03",
         gender: "male",
         bio: "whats a facebook?",
         location: "California",
-        currentCity: "Sacramento",
-        homeTown: "Chicago",
-        workPlace: "App Academy",
+        current_city: "Sacramento",
+        hometown: "Chicago",
+        workplace: "App Academy",
         education: "App Academy",
         authoredPostIds: [1],
         timelinePostIds: [1, 2],
@@ -27,7 +27,7 @@
       1: {
          id: 1,
          author_id: 1,
-         timelineOwnerId: 1,
+         timeline_owner_id: 1,
          mediaUrl: "mediahostingsite.com/medialink"
          body: "This is the very first post!",
          commentIds: [1,2],
