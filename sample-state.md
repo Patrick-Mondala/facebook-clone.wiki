@@ -55,6 +55,6 @@
     postForm: ["Post body cannot be blank"],
     commentForm: ["Comment body cannot be blank"]
   },
-  session: { currentUserId: 25 }
+  session: { id: 9 }
 }
 ```
